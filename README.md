@@ -136,23 +136,7 @@
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manoj-pandi&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoj-pandi&layout=compact&theme=default&hide_border=true" height="160" />
-</p>
-
----
-
-## 🎯 Currently
-
-- 🔨 Optimizing **BookMyDoctor** performance (targeting Lighthouse score 85+)
-- 📚 Deepening knowledge in **System Design** (HLD + LLD)
-- 🧩 Consistently solving **DSA problems** on LeetCode
-- 🚀 Preparing for **product-based company** interviews
-
----
 
 <p align="center">
   <i>Open to exciting full-stack opportunities. Let's build something great together!</i><br/>
