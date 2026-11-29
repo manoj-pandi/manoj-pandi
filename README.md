@@ -1,39 +1,36 @@
 <h1 align="center">Hi, I'm Manoj Pandi 👋</h1>
 
 <p align="center">
-  <b>Full Stack Developer · MERN Stack · AI-Integrated Apps</b><br/>
-  Building fast, scalable web applications that solve real-world problems
+  <b>Full Stack Developer · Healthcare Products · Developer Tools</b><br/>
+  I build software that solves real-world problems, from hospital systems at work to code-analysis tools on the side.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/a-manoj-pandi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://manojpandi-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/manoj461401/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="mailto:manoj461401@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://linkedin.com/in/a-manoj-pandi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://manojpandi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/manoj461401/"><img src="https://img.shields.io/badge/LeetCode-471%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="mailto:manoj461401@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+### 🧑‍💻 About Me
 
-- 💼 Full Stack Developer at **GegoSoft Technologies**, building finance and healthcare platforms
-- 🧠 2 years of hands-on experience with the **MERN stack** (MongoDB, Express, React, Node.js)
-- ⚡ Focused on **frontend performance**, Core Web Vitals, and building AI-integrated products
-- 🤖 Integrated **Google Gemini AI** and **OpenAI DALL·E 3** into production-ready apps
-- 🎯 Targeting **product-based companies** — passionate about scalable, impactful engineering
-- 📍 Based in **Madurai, India**
+- 💼 Full Stack Developer at **GegoSoft Technologies**, building **5 independently deployable healthcare products** (HMS with EHR, Blood Bank, Pharmacy, Laboratory, Inventory)
+- 🔐 Implemented **role-based access control** across all 5 products and **Razorpay** payments in the HMS
+- ⚡ Cut redundant API calls by **35%**, component render time by **30%** and **LCP** by **25%** on clinical dashboards
+- 🔍 Building developer tools with **static analysis (Babel AST)**, starting with UpgradeLens
+- 🎯 Open to full-stack roles at **product-based companies**
+
+### 📊 By the Numbers
+
+| 🏥 Healthcare products | ⚡ API calls cut | 🚀 LCP reduced | 🎯 UpgradeLens precision | 🧩 LeetCode |
+| :---: | :---: | :---: | :---: | :---: |
+| 5 | 35% | 25% | 92.8% | 471+ solved |
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 **Languages**
 
@@ -45,100 +42,72 @@
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend**
+**Backend & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-**Databases**
-
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**AI & Cloud**
+**Integrations & Tools**
 
-![Google Gemini](https://img.shields.io/badge/Google_Gemini_AI-4285F4?style=flat-square&logo=google&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_DALL·E_3-412991?style=flat-square&logo=openai&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-![ImageKit](https://img.shields.io/badge/ImageKit-FF5733?style=flat-square&logo=image&logoColor=white)
-
-**Tools & DevOps**
-
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
-### 🤖 [BlogGeniX — AI-Powered Blogging Platform](https://blog-genix.vercel.app/)
-> Full-stack MERN blogging platform with **Google Gemini AI** integration for content generation
+#### 🔍 [UpgradeLens: Dependency Upgrade Analyzer](https://upgradelens.vercel.app/) · [Source](https://github.com/manoj-pandi/upgradelens)
+> Scans any public GitHub repo and pinpoints every line that breaks in an Express 4 → 5 upgrade, with a copy-ready fix.
 
-- Integrated Google Gemini AI to auto-generate blog content, summaries, and creative writing suggestions, boosting content creation speed
-- Built an Admin Dashboard for post management, comment moderation, and platform analytics
-- Optimized image delivery using **ImageKit API** with secure media handling and fast CDN delivery
-- Deployed on **Vercel + Render** with automated CI/CD for zero-downtime releases
+- Upgrade bots like Dependabot bump versions but never show which code breaks, so Express 5 upgrades fail silently
+- Built **13 context-aware Babel AST rules**, GitHub REST API ingestion, a race-safe commit-pinned MongoDB cache and a TTL-indexed rate limiter, covered by **104 Vitest tests**
+- **92.8% precision** (100% on high-confidence findings) across **20 open-source repos**, **77%** fewer false positives
+- Cut scan-to-report latency by **53%** (10.3 s → 4.8 s) by co-locating serverless functions with the database
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Google Gemini AI` `ImageKit` `JWT` `Tailwind CSS` `Vite`
+`Next.js` `TypeScript` `Node.js` `Babel AST` `MongoDB` `Zod` `Vitest` `Vercel`
 
----
+#### 🏥 [BookMyDoctor: Doctor Appointment Booking](https://book-my-doctor-one.vercel.app/)
+> Healthcare booking platform with role-based access, scheduling and online payments.
 
-### 🏥 [BookMyDoctor — Doctor Appointment Booking System](https://book-my-doctor-one.vercel.app/)
-> Full-stack healthcare platform with role-based access, real-time scheduling, and online payments
+- Role-based authentication for Patients, Doctors and Admins with JWT and bcrypt
+- **Razorpay** payments with server-side validation and error handling
+- **100/100 Best Practices** and **88/100 Accessibility** on Lighthouse through semantic HTML and security headers
 
-- Achieved **100/100 Best Practices** and **88/100 Accessibility** Lighthouse score through semantic HTML, security headers, and web standards
-- Built role-based authentication for Patients, Doctors, and Admins with JWT and Bcrypt
-- Integrated **Razorpay** for secure online payments with proper validation and error handling
-- Implemented Cloudinary for optimized image uploads; identifying further performance improvements (LCP 3.1s → targeting sub-1.5s via `f_auto,q_auto` and lazy loading)
+`React` `Node.js` `Express.js` `MongoDB` `Razorpay` `Cloudinary` `JWT` `Tailwind CSS`
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Razorpay` `Cloudinary` `JWT` `Tailwind CSS`
+#### 🤖 [BlogGeniX: AI-Powered Blogging Platform](https://blog-genix.vercel.app/)
+> MERN blogging platform with Google Gemini for content generation.
 
----
+- Integrated **Google Gemini** to generate blog drafts, summaries and writing suggestions
+- Admin dashboard for post management, comment moderation and analytics
+- Image delivery through the **ImageKit** CDN; frontend on Vercel and backend on Render with Git-based deploys
 
-### 💬 [ChatApp — Real-Time Chat Application](https://chat-app-sigma-snowy.vercel.app/)
-> Full-stack real-time messaging app with **Socket.IO** for bi-directional communication
+`React` `Node.js` `Express.js` `MongoDB` `Google Gemini` `ImageKit` `JWT` `Vite`
 
-- Implemented Socket.IO rooms and auto-reconnect logic for reliable, low-latency message delivery
-- Built secure RESTful APIs with JWT authentication and MongoDB message persistence
-- Configured CORS policies and environment-based production builds for secure deployment
+#### 💬 [ChatApp: Real-Time Messaging](https://chat-app-sigma-snowy.vercel.app/)
+> Real-time chat built on Socket.IO.
 
-`React.js` `Socket.IO` `Node.js` `Express.js` `MongoDB` `JWT` `Cloudinary` `Tailwind CSS`
+- Socket.IO rooms with auto-reconnect for reliable message delivery
+- JWT-secured REST APIs with MongoDB message persistence and environment-based CORS policies
 
----
+`React` `Socket.IO` `Node.js` `Express.js` `MongoDB` `JWT`
 
-### 🎨 [Text-to-Image SaaS — AI Image Generator](https://texts-to-images.netlify.app/)
-> Full-stack SaaS platform using **OpenAI DALL·E 3** to generate images from text prompts
-
-- Integrated **OpenAI DALL·E 3 API** for high-quality AI image generation from user text prompts
-- Built a credit-based system with **Razorpay** payment integration for monetization
-- Implemented JWT authentication and secure API routes for access control
-
-`React.js` `Node.js` `Express.js` `MongoDB` `OpenAI DALL·E 3` `Razorpay` `JWT` `Tailwind CSS`
+**More:** [Text-to-Image SaaS](https://texts-to-images.netlify.app/) (OpenAI image generation with Razorpay credits) · [Travellers' Tales](https://travellers-tales-a79a3.web.app/) (Firebase travel community)
 
 ---
-
-### ✈️ [Travellers' Tales — Travel Community Platform](https://travellers-tales-a79a3.web.app/)
-> Community platform for travel stories, blogs, photos, and video sharing with monetization
-
-- Built with **Firebase** for real-time data, authentication, and hosting
-- Designed a Friendzone feature for connecting like-minded travelers and joint trip planning
-
-`HTML` `CSS` `JavaScript` `Firebase`
-
----
-
-
 
 <p align="center">
-  <i>Open to exciting full-stack opportunities. Let's build something great together!</i><br/>
-  <a href="mailto:manoj461401@gmail.com">manoj461401@gmail.com</a>
+  <i>Open to full-stack roles. Reach me at <a href="mailto:manoj461401@gmail.com">manoj461401@gmail.com</a></i>
 </p>
