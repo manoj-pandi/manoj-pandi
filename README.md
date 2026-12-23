@@ -33,27 +33,7 @@
 
 🎓 BE Computer Science and Engineering, Vaigai College of Engineering (2020 to 2024), CGPA 8.63/10
 
-### 📊 By the Numbers
 
-| 🎨 Frontend | ⚙️ Backend |
-| :---: | :---: |
-| **25%** lower LCP | **5** healthcare products with RBAC |
-| **30%** faster component renders | **53%** lower scan latency (UpgradeLens) |
-| **35%** fewer redundant API calls | **104** Vitest tests, **92.8%** precision |
-
----
-
-### 🔍 Featured Project
-
-#### [UpgradeLens: Dependency Upgrade Analyzer](https://upgradelens.vercel.app/) · [Source](https://github.com/manoj-pandi/upgradelens)
-> Scans any public GitHub repo and pinpoints every line that breaks in an Express 4 → 5 upgrade, with a copy-ready fix.
-
-- **Problem:** upgrade bots like Dependabot bump versions but never show which code breaks, so Express 5 upgrades fail silently
-- **Backend:** **13 context-aware Babel AST rules**, GitHub REST API ingestion, a race-safe commit-pinned **MongoDB** cache and a **TTL-indexed rate limiter**, covered by **104 Vitest tests**
-- **Frontend:** responsive **Next.js 16** UI that maps every finding to its file and line with a copy-ready fix
-- **Results:** **92.8% precision** (100% on high-confidence findings) across **20 open-source repos**, **77%** fewer false positives, and **53%** lower scan-to-report latency (10.3 s → 4.8 s) by co-locating serverless functions with the database
-
-`Next.js` `TypeScript` `Node.js` `Babel AST` `MongoDB` `Zod` `Vitest` `Vercel`
 
 ---
 
