@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/a-manoj-pandi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://manojpandi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/manoj461401/"><img src="https://img.shields.io/badge/LeetCode-475%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/manoj461401/"><img src="https://img.shields.io/badge/LeetCode-525%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
   <a href="mailto:manoj461401@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
